@@ -1,0 +1,178 @@
+* {
+    margin:0;
+    padding: 0;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    background-color: black;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    cursor: pointer;
+    
+    
+
+    
+}
+
+/* nav-list it is inside navbar */
+.nav-list{
+    width: 50%;
+    /* background-color: black; */
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.nav-list li{
+    padding: 40px;
+
+}
+
+.nav-list li a{
+    /* to remove underline */
+    text-decoration: none;
+    color:white;
+
+}
+
+.nav-list li a{
+    /* to remove underline */
+    text-decoration: none;
+    color:white;
+
+}
+
+/* sudo selector hover */
+.nav-list li a:hover{
+    color: grey;
+
+}
+
+
+.rightnav {
+    width: 50%;
+    text-align: right;
+    padding: 20px;
+    align-items: center;
+   
+}
+
+
+/* image */
+
+.logo img {
+    width: 20%;
+    border: 3px solid white;
+    border-radius: 50px;
+    /* background-color: balck; */
+    display: flex;
+    
+   
+
+}
+
+#search {
+    font-size: 14px;
+    padding: 8px 20px;
+    margin: 7px 0;
+    border: 2px solid white;
+    border-radius: 8px;
+  
+   
+
+}
+
+.background {
+    background: rgba(0, 0, 0, 0.7) url(/img/ChatGPT_img.png);
+    background-size: cover;
+    background-blend-mode: darken;
+    
+}
+
+/* box main */
+.box-main {
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    max-width: 50%;
+    margin: auto;
+    height: 80%;
+    
+}
+
+.firstsection {
+    height: 100vh;
+}
+.secondhalf img {
+    width: auto;
+    height: 150px;
+}
+.firsthalf {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.secondhalf {
+    width: 30%;
+    
+
+
+}
+
+.secondhalf img{
+
+    border:4px solid white;
+    border-radius: 50px;
+    display: block;
+    margin: auto;
+
+
+}
+
+.text-big {
+    font-size: 50px;
+}
+
+.text-small {
+    font-size: 25px;
+}
+
+.btn {
+    padding: 8px 20px;
+    margin: 7px 0;
+    border: 2px solid white;
+    border-radius: 8px;
+    /* font-size: 18px;  */
+    background: none;
+    color:white;
+    cursor: pointer;
+    
+}
+
+
+.secRight {
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    max-width: 80%;
+    margin: auto;
+    
+}
+
+.imgFluid {
+    width: auto;
+    height: 100px;
+    
+}
